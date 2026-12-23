@@ -1,0 +1,122 @@
+@use "../../styles/variables" as *;
+
+.design {
+  position: relative;
+  height: 100vh;
+  height: 100svh;
+  overflow: hidden;
+  background: $black;
+  color: $ink;
+}
+
+.headline {
+  @include display-xl;
+  position: absolute;
+  z-index: 1;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-transform: capitalize;
+  color: #f5f5f7;
+  font-size: clamp(3.4rem, 12.5vw, 15rem);
+  line-height: 0.88;
+  letter-spacing: -0.055em;
+  will-change: transform;
+
+  span {
+    display: block;
+  }
+
+  @include mobile {
+    font-size: clamp(3.2rem, 17vw, 7rem);
+  }
+}
+
+.layer {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  display: grid;
+  place-items: center;
+  will-change: transform, opacity;
+  pointer-events: none;
+}
+
+.phone {
+  height: 76vh;
+  width: auto;
+  max-width: 92vw;
+  object-fit: contain;
+
+  @include mobile {
+    height: auto;
+    width: 92vw;
+    max-height: 66vh;
+  }
+}
+
+.tall {
+  height: 78vh;
+  width: auto;
+  max-width: 92vw;
+  object-fit: contain;
+}
+
+.wide {
+  width: min(92vw, 1500px);
+  height: auto;
+  max-height: 80vh;
+  object-fit: contain;
+}
+
+.lineup {
+  width: min(86vw, 1400px);
+  max-height: 76vh;
+  height: auto;
+  object-fit: contain;
+}
+
+.multiply {
+  mix-blend-mode: multiply;
+}
+
+.captions {
+  position: absolute;
+  z-index: 4;
+  left: clamp(1.2rem, 6vw, 6rem);
+  bottom: 9vh;
+
+  @include mobile {
+    left: 0;
+    right: 0;
+    bottom: 6vh;
+    text-align: center;
+    padding: 0 1.2rem;
+  }
+}
+
+.caption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: max-content;
+  max-width: 90vw;
+  font-size: clamp(1.5rem, 3vw, 2.7rem);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+  line-height: 1.1;
+  color: $ink;
+
+  span {
+    display: block;
+  }
+
+  @include mobile {
+    left: 50%;
+    translate: -50% 0;
+    width: 90vw;
+  }
+}

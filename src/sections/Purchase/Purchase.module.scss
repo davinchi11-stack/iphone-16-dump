@@ -1,0 +1,30 @@
+@use "../../styles/variables" as *;
+
+.purchase {
+  background: #fff;
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  justify-items: center;
+  gap: clamp(1.5rem, 5vw, 6rem);
+  padding: clamp(5rem, 12vh, 9rem) clamp(1.2rem, 8vw, 10rem);
+  overflow: hidden;
+
+  @include mobile {
+    grid-template-columns: 1fr;
+    padding-top: 5rem;
+  }
+}
+
+.media {
+  width: min(100%, 36rem);
+  will-change: transform;
+}
+
+.caption {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.95rem;
+  color: $mid;
+}

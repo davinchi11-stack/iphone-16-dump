@@ -1,0 +1,39 @@
+@use "../../styles/variables" as *;
+
+.nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: 100;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 clamp(1.2rem, 4vw, 3rem);
+  height: 3.4rem;
+  pointer-events: none;
+}
+
+.title {
+  pointer-events: auto;
+  font-size: 1.15rem;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+  color: #fff;
+  mix-blend-mode: difference;
+}
+
+.buy {
+  pointer-events: auto;
+  background: $blue;
+  color: #fff;
+  font-size: 0.85rem;
+  font-weight: 500;
+  padding: 0.38rem 0.95rem;
+  border-radius: 980px;
+  transition: background 0.3s $ease;
+
+  &:hover {
+    background: $blue-hover;
+  }
+}

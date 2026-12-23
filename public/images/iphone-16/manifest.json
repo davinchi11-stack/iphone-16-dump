@@ -1,0 +1,32 @@
+{
+  "product": "Apple iPhone 16 (6.1-inch, standard model)",
+  "note": "All imagery is official Apple media. Frame sequences were extracted with FFmpeg from Apple's own product animation clips and exported as WebP. No continuous 360-degree rotation of iPhone 16 is published by Apple, so the Design section uses separate authentic stills rather than a fake rotation.",
+  "sequences": {
+    "frames/hero (60 frames, alpha, 1278px) + frames/hero-sm (800px)": "https://www.apple.com/105/media/us/iphone-16/2024/80d511ff-4df8-4dc2-be09-c07bf7352168/anim/hero/xlarge.webm",
+    "frames/camera (76 frames, 1280px) + frames/camera-sm (720px)": "https://www.apple.com/105/media/us/iphone-16/2024/3bd53bf6-27ee-4633-bd00-597a4ec4bf1b/anim/camera-control-hero/large.mp4",
+    "frames/performance (91 frames, 1280px) + frames/performance-sm (720px)": "https://www.apple.com/105/media/us/iphone-16/2024/3bd53bf6-27ee-4633-bd00-597a4ec4bf1b/anim/chip/large.mp4"
+  },
+  "stills": {
+    "colours/{black,white,pink,teal,ultramarine}-select.webp": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-{colour}-select-202409?wid=1880&hei=2224&fmt=png-alpha",
+    "colours/{colour}-swatch.webp": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/finish-{colour}-202409",
+    "features/{colour}-camera-closeup.webp": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-{colour}-select-202409_AV2",
+    "features/{colour}-camera-corner.webp": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-{colour}-select-202409_AV3",
+    "product/angled-display.webp": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-model-unselect-gallery-2-202409_GEO_US",
+    "product/store-lineup.webp": "https://store.storeimages.cdn-apple.com/1/as-images.apple.com/is/iphone-16-finish-select-202409-6-1inch_GEO_US",
+    "product/side-angle.webp": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/article/Apple-iPhone-16-hero-240909_inline.jpg.large_2x.jpg",
+    "product/finish-lineup.webp": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/article/Apple-iPhone-16-finish-lineup-240909_big.jpg.large_2x.jpg",
+    "product/two-phones.webp": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/article/Apple-iPhone-16-lineup-240909_big.jpg.large_2x.jpg",
+    "features/apple-intelligence.webp": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/article/Apple-iPhone-16-Apple-Intelligence-240909_big.jpg.large_2x.jpg",
+    "features/genmoji.webp": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/article/Apple-iPhone-16-Apple-Intelligence-Genmoji-240909_inline.jpg.large_2x.jpg",
+    "features/camera-control-0{1,2,3}.webp": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/article/Apple-iPhone-16-Camera-Control-0{1,2,3}-240909_inline.jpg.large_2x.jpg",
+    "features/photographic-styles.webp": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/article/Apple-iPhone-16-Photographic-Styles-01-240909_inline.jpg.large_2x.jpg",
+    "lifestyle/fusion-1x-0{1,2,3}.webp": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/article/Apple-iPhone-16-Fusion-1x-photography-0{1,2,3}-240909_big.jpg.large_2x.jpg",
+    "lifestyle/telephoto-2x.webp": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/article/Apple-iPhone-16-Fusion-2x-Telephoto-photography-240909_big.jpg.large_2x.jpg",
+    "lifestyle/ultra-wide-0{1,2}.webp": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/article/Apple-iPhone-16-Ultra-Wide-photography-0{1,2}-240909_big.jpg.large_2x.jpg",
+    "lifestyle/macro.webp": "https://www.apple.com/newsroom/images/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/article/Apple-iPhone-16-macro-photography-240909_big.jpg.large_2x.jpg"
+  },
+  "factSources": [
+    "https://www.apple.com/iphone-16/specs/",
+    "https://www.apple.com/newsroom/2024/09/apple-introduces-iphone-16-and-iphone-16-plus/"
+  ]
+}
